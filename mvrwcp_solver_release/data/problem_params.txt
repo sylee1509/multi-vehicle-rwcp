@@ -1,0 +1,4 @@
+edgefileName	outputfileName	vehiclefileName	computationtimefileName	drawQGIS	problem_type
+.txt	_output	vehicle.txt	computation_time.txt	1	3
+				"0: not read and write edge shape
+1: read and write edge shape (speed can decrease)"	// type 0: MCARP (depot == landfill) / type 1: MCARP with intermediate facilities / type 2: MCARP with turn penalty / type 3: MCARP with intermediate facilities with turn penalty
