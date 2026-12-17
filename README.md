@@ -14,7 +14,7 @@ The file formats are described in the README files inside the corresponding dire
 
 Lee, S., Han, S., & Kim, B.-I. (2026).
 [Equitable and visually attractive arc routing for residential waste collection with heterogeneous fleets](https://doi.org/10.1016/j.tre.2026.105276).
-*Transportation Research Part E: Logistics and Transportation Review*, **216**, Article 105276.
+*Transportation Research Part E: Logistics and Transportation Review, 216*, Article 105276.
 
 If you use the benchmark instances, experimental results, or solver in your research, please cite the paper.
 
