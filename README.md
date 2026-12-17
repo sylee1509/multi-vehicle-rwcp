@@ -10,6 +10,28 @@ The file formats are described in the README files inside the corresponding dire
 
 ---
 
+## Paper and Citation
+
+Lee, S., Han, S., & Kim, B.-I. (2026).
+[Equitable and visually attractive arc routing for residential waste collection with heterogeneous fleets](https://doi.org/10.1016/j.tre.2026.105276).
+*Transportation Research Part E: Logistics and Transportation Review*, **216**, Article 105276.
+
+If you use the benchmark instances, experimental results, or solver in your research, please cite the paper.
+
+```bibtex
+@article{lee2026equitable,
+  author  = {Lee, Seungyeop and Han, Sangil and Kim, Byung-In},
+  title   = {Equitable and visually attractive arc routing for residential waste collection with heterogeneous fleets},
+  journal = {Transportation Research Part E: Logistics and Transportation Review},
+  year    = {2026},
+  volume  = {216},
+  pages   = {105276},
+  doi     = {10.1016/j.tre.2026.105276}
+}
+```
+
+---
+
 ## Repository Structure and Guide
 
 This repository is organized into benchmark instance data, curated experimental results, and a solver release package.
